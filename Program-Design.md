@@ -2,35 +2,34 @@
 
 ## 데스크탑(PC)
 ### 첫 화면: 랜딩 페이지
-![image](uploads/dac6f5b48f62c9595eb8ad558b703849/image.png)
+![image](https://user-images.githubusercontent.com/58842550/162667966-3f5b6c6e-b65c-4c83-8bc6-65135a9e8005.png)
 
 ### 메인 화면: 대피소 검색 페이지
-![image](uploads/0be7a2e47b690d0549cc2b19b3071786/image.png)
+![image](https://user-images.githubusercontent.com/58842550/162667990-f394dbb3-8a49-406d-be12-c9cb920d9c73.png)
 
 ### 메인 화면: 대피소 검색 리스트
-![image](uploads/db86961994a34973395eeb4561ab5ecb/image.png)
+![image](https://user-images.githubusercontent.com/58842550/162668007-338eb92b-38f2-4916-817e-0332e78b0ca9.png)
 
 ### 메인 화면: 대피소 상세 모달창
-![image](uploads/0d1d4c70a2f5e313fa745352396d9694/image.png)
+![image](https://user-images.githubusercontent.com/58842550/162668017-a173c151-9808-4e75-a1ac-9aff266e103d.png)
 
 ### 뉴스 화면: 뉴스 리스트 & 워드 클라우드
-![image](uploads/5a4e317a9f8fbd2ed083df6ceca8ea78/image.png)
+![image](https://user-images.githubusercontent.com/58842550/162668034-856d17ad-3dc3-46f5-838a-68e4a90594d9.png)
 
 ---
 
 ## 모바일(Smartphone)
 ### 메인 화면: 대피소 검색 리스트
-![image](uploads/122e816aa15b76fe3218bf4a389f02a9/image.png)
+![image](https://user-images.githubusercontent.com/58842550/162668059-aea2cafb-9798-4ad5-90dd-a870d527a9f4.png)
 
 ### 뉴스 화면: 뉴스 리스트 & 워드 클라우드
-![image](uploads/35a10a81db41dd4273a924d8fc27626c/image.png)
-
+![image](https://user-images.githubusercontent.com/58842550/162668075-0065f620-1028-45c4-bbcb-a573d78bb800.png)
 # Swagger
 ## 링크
 **https://j6a403.p.ssafy.io/api/swagger-ui/**
 
 ## 스크린샷
-![j6a403.p.ssafy.io_api_swagger-ui___1_](uploads/52ac6781002c31d96275155db01fa5c9/j6a403.p.ssafy.io_api_swagger-ui___1_.png)
+![image](https://user-images.githubusercontent.com/58842550/162668127-95b3e42d-4883-467d-9c6a-13276c04c277.png)
 
 ## API 명세서
 
